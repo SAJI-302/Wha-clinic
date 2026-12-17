@@ -29,7 +29,7 @@ const K = {
   settings: "wc:settings", patients: "wc:patients", appointments: "wc:appointments",
   tokenCounters: "wc:counters"
 };
-const today = () => new Date().toISOString().slice(0, 10);
+const today = () => new Date(). toLocaleDateString("en-CA", {timeZone: "Asia/Karachi"});
 const safe = (s, n=100) => String(s || "").trim().slice(0, n);
 const money = n => Math.max(0, Number(n) || 0);
 
