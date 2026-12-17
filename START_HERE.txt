@@ -1,0 +1,29 @@
+WAHAB CLINIC WEBSITE — START HERE
+
+1) Extract this ZIP.
+2) Open the wahab_clinic folder.
+3) Upload ALL items inside that folder to your GitHub repository.
+   Make sure server.js, package.json, render.yaml and the public folder are included.
+4) The website page is public/index.html. Do not move it out of public.
+5) On Render, create a Web Service from that GitHub repository.
+   Build command: npm install
+   Start command: npm start
+6) Add the environment variables listed in .env.example and README.md.
+   Never upload your real .env file or share your Upstash token/passwords.
+
+Required:
+- UPSTASH_REDIS_REST_URL
+- UPSTASH_REDIS_REST_TOKEN
+- JWT_SECRET
+- ADMIN_PASSWORD
+- RECEPTION_PASSWORD
+- DOCTOR_WAHAB_PASSWORD
+- DOCTOR_MIRAL_PASSWORD
+
+Staff usernames:
+- Admin: admin
+- Reception: reception
+- Dr. Wahab: wahab
+- Dr. Miral: miral
+
+This is an MVP starter. Test with dummy patient data before using it at a real clinic.
